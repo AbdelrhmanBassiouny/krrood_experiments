@@ -32,6 +32,8 @@ tracks:
   wave: response
 items:
 - id: experiments-on-current-version
+  kind: maintenance
+  size: L
   title: Run the experiments and the agent loop on the current version only
   track: port
   depends_on:
@@ -45,6 +47,8 @@ items:
 
     '
 - id: proofs-on-current-version
+  kind: maintenance
+  size: M
   title: Point the proofs at the current version and sketch them in the paper
   track: theory
   depends_on: []
@@ -57,6 +61,8 @@ items:
 
     '
 - id: owl2bench-rerun
+  kind: maintenance
+  size: L
   title: Rerun every OWL2Bench result on the current version
   track: evaluation
   depends_on:
@@ -70,6 +76,8 @@ items:
 
     '
 - id: lubm-evaluation
+  kind: feature
+  size: L
   title: 'Evaluate on LUBM: closure, loading and its 14 queries'
   track: evaluation
   depends_on:
@@ -83,6 +91,8 @@ items:
 
     '
 - id: retraction-agent-loop
+  kind: feature
+  size: M
   title: Agent loop variant whose perceived facts change and disappear
   track: evaluation
   depends_on:
@@ -96,6 +106,8 @@ items:
 
     '
 - id: reflection-listing
+  kind: feature
+  size: M
   title: 'Listing: an EQL query over the agent''s own queries and rules'
   track: evaluation
   depends_on: []
@@ -109,6 +121,7 @@ items:
     '
   repository: AbdelrhmanBassiouny/cognitive_robot_abstract_machine
 - id: rebuttal-response
+  kind: feature
   title: Write the author response to the four reviews
   track: writing
   branch: claude/dreamy-lovelace-u8zftd
@@ -125,6 +138,8 @@ items:
     '
   repository: AbdelrhmanBassiouny/krrood_aamas
 - id: paper-revision
+  kind: maintenance
+  size: L
   title: Revise the paper for the response and the camera-ready
   track: writing
   depends_on:
@@ -139,6 +154,8 @@ items:
   repository: AbdelrhmanBassiouny/krrood_aamas
 
 - id: revision-commits-to-main
+  kind: feature
+  size: XL
   title: The revision branch's EQL and ORMatic commits on cram2 main
   track: port
   depends_on: []
@@ -151,6 +168,8 @@ items:
     '
   repository: AbdelrhmanBassiouny/cognitive_robot_abstract_machine
 - id: ontomatic-on-main
+  kind: feature
+  size: XL
   title: Sorin Arion's Ontomatic port on cram2 main
   track: port
   depends_on: []
@@ -166,6 +185,8 @@ items:
   repository: sorinar329/cognitive_robot_abstract_machine
 
 - id: ontomatic-paper-check
+  kind: maintenance
+  size: M
   title: Check main's Ontomatic against the supplement and the earlier OWL2Bench closure
   track: port
   depends_on:
@@ -179,3 +200,5 @@ items:
 
     '
   repository: AbdelrhmanBassiouny/cognitive_robot_abstract_machine
+
+focus: [phd]
